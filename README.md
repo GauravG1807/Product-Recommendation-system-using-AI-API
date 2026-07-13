@@ -1,4 +1,4 @@
-# 🧠 Aura AI — Product Recommendation System
+# 🧠 Chitti AI — Product Recommendation System
 
 An AI-powered product recommendation system built with **React + Vite**. Users can browse a catalog of 20 products and chat with an intelligent assistant that recommends the best products based on their preferences, budget, and needs.
 
